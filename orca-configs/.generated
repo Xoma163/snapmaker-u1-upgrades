@@ -1,0 +1,6 @@
+machine/! Snapmaker U1.json
+process/! default hq.json
+process/! default.json
+filament/! Bambu PLA Basic.json
+filament/! Bambu PLA Lite.json
+filament/! Bambu PLA Matte.json

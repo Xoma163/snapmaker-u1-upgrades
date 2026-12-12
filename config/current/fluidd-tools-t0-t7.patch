@@ -1,0 +1,199 @@
+--- a/fluidd.cfg
++++ b/fluidd.cfg
+@@ -80,101 +80,101 @@
+ gcode:
+     SWITCH_OF_EXTENDED_EXTRUDER INDEX=7
+ 
+-[gcode_macro T8]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=8
+-
+-[gcode_macro T9]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=9
+-
+-[gcode_macro T10]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=10
+-
+-[gcode_macro T11]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=11
+-
+-[gcode_macro T12]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=12
+-
+-[gcode_macro T13]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=13
+-
+-[gcode_macro T14]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=14
+-
+-[gcode_macro T15]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=15
+-
+-[gcode_macro T16]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=16
+-
+-[gcode_macro T17]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=17
+-
+-[gcode_macro T18]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=18
+-
+-[gcode_macro T19]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=19
+-
+-[gcode_macro T20]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=20
+-
+-[gcode_macro T21]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=21
+-
+-[gcode_macro T22]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=22
+-
+-[gcode_macro T23]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=23
+-
+-[gcode_macro T24]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=24
+-
+-[gcode_macro T25]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=25
+-
+-[gcode_macro T26]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=26
+-
+-[gcode_macro T27]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=27
+-
+-[gcode_macro T28]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=28
+-
+-[gcode_macro T29]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=29
+-
+-[gcode_macro T30]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=30
+-
+-[gcode_macro T31]
+-gcode:
+-    SWITCH_OF_EXTENDED_EXTRUDER INDEX=31
++# [gcode_macro T8]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=8
++
++# [gcode_macro T9]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=9
++
++# [gcode_macro T10]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=10
++
++# [gcode_macro T11]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=11
++
++# [gcode_macro T12]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=12
++
++# [gcode_macro T13]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=13
++
++# [gcode_macro T14]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=14
++
++# [gcode_macro T15]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=15
++
++# [gcode_macro T16]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=16
++
++# [gcode_macro T17]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=17
++
++# [gcode_macro T18]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=18
++
++# [gcode_macro T19]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=19
++
++# [gcode_macro T20]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=20
++
++# [gcode_macro T21]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=21
++
++# [gcode_macro T22]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=22
++
++# [gcode_macro T23]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=23
++
++# [gcode_macro T24]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=24
++
++# [gcode_macro T25]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=25
++
++# [gcode_macro T26]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=26
++
++# [gcode_macro T27]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=27
++
++# [gcode_macro T28]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=28
++
++# [gcode_macro T29]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=29
++
++# [gcode_macro T30]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=30
++
++# [gcode_macro T31]
++# gcode:
++#     SWITCH_OF_EXTENDED_EXTRUDER INDEX=31
+ 
+ [gcode_macro MOVE_TO_DISCARD_FILAMENT_POSITION]
+ gcode:

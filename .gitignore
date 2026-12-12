@@ -1,0 +1,16 @@
+/.trash/
+/config/**/persistent/agent.json
+/config/**/snapmaker/product_info.json
+/config/**/openrfid_user.cfg
+*.bkp
+*.bak
+*.bak-*
+.venv/
+*.pyc
+/data/
+/AGENTS.md
+__pycache__/
+/.idea/
+.env
+.env.*
+!.env.example

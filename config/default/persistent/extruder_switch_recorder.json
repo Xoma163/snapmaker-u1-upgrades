@@ -1,0 +1,30 @@
+{
+    "extruder": {
+        "switch_count": 5,
+        "retry_count": 0,
+        "error_count": 0,
+        "fan_error_count": 0,
+        "last_maintenance_count": 0
+    },
+    "extruder1": {
+        "switch_count": 16,
+        "retry_count": 0,
+        "error_count": 0,
+        "fan_error_count": 0,
+        "last_maintenance_count": 0
+    },
+    "extruder2": {
+        "switch_count": 52,
+        "retry_count": 3,
+        "error_count": 0,
+        "fan_error_count": 0,
+        "last_maintenance_count": 0
+    },
+    "extruder3": {
+        "switch_count": 50,
+        "retry_count": 0,
+        "error_count": 0,
+        "fan_error_count": 0,
+        "last_maintenance_count": 0
+    }
+}

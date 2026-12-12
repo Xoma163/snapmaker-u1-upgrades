@@ -1,0 +1,149 @@
+{
+  "default_acceleration": [
+    "7000",
+    "nil",
+    "7000",
+    "nil",
+    "7000",
+    "nil",
+    "7000",
+    "nil"
+  ],
+  "from": "User",
+  "gap_infill_speed": [
+    "30",
+    "nil",
+    "30",
+    "nil",
+    "30",
+    "nil",
+    "30",
+    "nil"
+  ],
+  "inherits": "0.20 Standard @Snapmaker U1 (0.4 nozzle)",
+  "initial_layer_infill_speed": [
+    "50",
+    "nil",
+    "50",
+    "nil",
+    "50",
+    "nil",
+    "50",
+    "nil"
+  ],
+  "initial_layer_speed": [
+    "30",
+    "nil",
+    "30",
+    "nil",
+    "30",
+    "nil",
+    "30",
+    "nil"
+  ],
+  "inner_wall_acceleration": [
+    "7000",
+    "nil",
+    "7000",
+    "nil",
+    "7000",
+    "nil",
+    "7000",
+    "nil"
+  ],
+  "inner_wall_speed": [
+    "50",
+    "nil",
+    "50",
+    "nil",
+    "50",
+    "nil",
+    "50",
+    "nil"
+  ],
+  "internal_solid_infill_speed": [
+    "100",
+    "nil",
+    "100",
+    "nil",
+    "100",
+    "nil",
+    "100",
+    "nil"
+  ],
+  "name": "! default hq",
+  "outer_wall_speed": [
+    "50",
+    "nil",
+    "50",
+    "nil",
+    "50",
+    "nil",
+    "50",
+    "nil"
+  ],
+  "prime_volume": "15",
+  "print_extruder_id": [
+    "1",
+    "1",
+    "2",
+    "2",
+    "3",
+    "3",
+    "4",
+    "4"
+  ],
+  "print_extruder_variant": [
+    "Direct Drive Standard",
+    "Direct Drive High Flow",
+    "Direct Drive Standard",
+    "Direct Drive High Flow",
+    "Direct Drive Standard",
+    "Direct Drive High Flow",
+    "Direct Drive Standard",
+    "Direct Drive High Flow"
+  ],
+  "print_settings_id": "! default hq",
+  "sparse_infill_speed": [
+    "100",
+    "nil",
+    "100",
+    "nil",
+    "100",
+    "nil",
+    "100",
+    "nil"
+  ],
+  "support_interface_speed": [
+    "100",
+    "nil",
+    "100",
+    "nil",
+    "100",
+    "nil",
+    "100",
+    "nil"
+  ],
+  "top_surface_speed": [
+    "30",
+    "nil",
+    "30",
+    "nil",
+    "30",
+    "nil",
+    "30",
+    "nil"
+  ],
+  "travel_speed": [
+    "300",
+    "nil",
+    "300",
+    "nil",
+    "300",
+    "nil",
+    "300",
+    "nil"
+  ],
+  "version": "2.4.0.22",
+  "wall_loops": "3"
+}

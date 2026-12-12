@@ -1,0 +1,44 @@
+{
+    "print_job": {
+        "flow_calibrate": [
+            true,
+            true,
+            true,
+            true
+        ],
+        "preextrude_filament": [
+            false,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+        ]
+    }
+}

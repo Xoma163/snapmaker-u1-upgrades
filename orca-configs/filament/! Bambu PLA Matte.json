@@ -1,0 +1,55 @@
+{
+  "compatible_printers": [
+    "Snapmaker U1 (0.4 nozzle)"
+  ],
+  "complete_print_exhaust_fan_speed": [
+    "0",
+    "70",
+    "70",
+    "70",
+    "70",
+    "70"
+  ],
+  "during_print_exhaust_fan_speed": [
+    "30",
+    "70",
+    "70",
+    "70",
+    "70",
+    "70"
+  ],
+  "filament_cost": [
+    "1400"
+  ],
+  "filament_extruder_variant": [
+    "Direct Drive Standard",
+    "Direct Drive High Flow",
+    "Direct Drive Extra High Flow",
+    "Bowden Standard",
+    "Bowden High Flow",
+    "Bowden Extra High Flow"
+  ],
+  "filament_max_volumetric_speed": [
+    "20",
+    "19.5",
+    "40",
+    "11",
+    "19.5",
+    "25"
+  ],
+  "filament_retraction_length": [
+    "0.4",
+    "0.4",
+    "0.4",
+    "nil",
+    "nil",
+    "nil"
+  ],
+  "filament_settings_id": [
+    "! Bambu PLA Matte"
+  ],
+  "from": "User",
+  "inherits": "Bambu PLA Matte @System",
+  "name": "! Bambu PLA Matte",
+  "version": "2.4.0.26"
+}

@@ -1,0 +1,11 @@
+{
+  "default": {
+    "Kp": 37.45760790563292,
+    "Ki": 13.143103005447344,
+    "Kd": 26.68837772614676,
+    "full_power_threshold": null,
+    "zero_power_threshold": null,
+    "settle_delta": 2.0,
+    "settle_slope": 0.5
+  }
+}

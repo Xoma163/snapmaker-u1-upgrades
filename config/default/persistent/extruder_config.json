@@ -1,0 +1,30 @@
+{
+    "extruder": {
+        "xy_park_position": [
+            35.17,
+            332.2
+        ],
+        "y_idle_position": 250.0
+    },
+    "extruder1": {
+        "xy_park_position": [
+            102.64,
+            332.2
+        ],
+        "y_idle_position": 250.0
+    },
+    "extruder2": {
+        "xy_park_position": [
+            170.38,
+            332.2
+        ],
+        "y_idle_position": 250.0
+    },
+    "extruder3": {
+        "xy_park_position": [
+            237.48,
+            332.2
+        ],
+        "y_idle_position": 250.0
+    }
+}

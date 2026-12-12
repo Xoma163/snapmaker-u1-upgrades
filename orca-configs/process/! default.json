@@ -1,0 +1,131 @@
+{
+  "bridge_acceleration": [
+    "1500",
+    "nil",
+    "1500",
+    "nil",
+    "1500",
+    "nil",
+    "1500",
+    "nil"
+  ],
+  "default_acceleration": [
+    "2500",
+    "nil",
+    "2500",
+    "nil",
+    "2500",
+    "nil",
+    "2500",
+    "nil"
+  ],
+  "from": "User",
+  "inherits": "0.20 Standard @Snapmaker U1 (0.4 nozzle)",
+  "initial_layer_infill_speed": [
+    "100",
+    "nil",
+    "100",
+    "nil",
+    "100",
+    "nil",
+    "100",
+    "nil"
+  ],
+  "initial_layer_travel_acceleration": [
+    "1000",
+    "nil",
+    "1000",
+    "nil",
+    "1000",
+    "nil",
+    "1000",
+    "nil"
+  ],
+  "inner_wall_acceleration": [
+    "3000",
+    "nil",
+    "3000",
+    "nil",
+    "3000",
+    "nil",
+    "3000",
+    "nil"
+  ],
+  "internal_solid_infill_acceleration": [
+    "5000",
+    "nil",
+    "5000",
+    "nil",
+    "5000",
+    "nil",
+    "5000",
+    "nil"
+  ],
+  "name": "! default",
+  "outer_wall_acceleration": [
+    "3000",
+    "nil",
+    "3000",
+    "nil",
+    "3000",
+    "nil",
+    "3000",
+    "nil"
+  ],
+  "prime_volume": "15",
+  "print_extruder_id": [
+    "1",
+    "1",
+    "2",
+    "2",
+    "3",
+    "3",
+    "4",
+    "4"
+  ],
+  "print_extruder_variant": [
+    "Direct Drive Standard",
+    "Direct Drive High Flow",
+    "Direct Drive Standard",
+    "Direct Drive High Flow",
+    "Direct Drive Standard",
+    "Direct Drive High Flow",
+    "Direct Drive Standard",
+    "Direct Drive High Flow"
+  ],
+  "print_settings_id": "! default",
+  "skeleton_infill_density": "10%",
+  "skin_infill_density": "10%",
+  "sparse_infill_acceleration": [
+    "5000",
+    "nil",
+    "5000",
+    "nil",
+    "5000",
+    "nil",
+    "5000",
+    "nil"
+  ],
+  "support_interface_speed": [
+    "85",
+    "nil",
+    "85",
+    "nil",
+    "85",
+    "nil",
+    "85",
+    "nil"
+  ],
+  "travel_acceleration": [
+    "5000",
+    "nil",
+    "5000",
+    "nil",
+    "5000",
+    "nil",
+    "5000",
+    "nil"
+  ],
+  "version": "2.4.0.22",
+  "wall_loops": "3"
+}
